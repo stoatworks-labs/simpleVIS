@@ -125,6 +125,7 @@ src-tauri/         Rust. Sockets, serial, nothing lighting-specific.
   src/net.rs       sockets and the publish loop
   src/serial.rs    Enttec DMX USB Pro
   crates/diag/     vendored fleet diagnostics module
+  crates/permissions/  vendored from av-launcher: the macOS permission check at launch. Don't edit here.
   tests/receive.rs real datagrams on real sockets
 ```
 

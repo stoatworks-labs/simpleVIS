@@ -188,6 +188,11 @@ pub fn run() {
                 usb_universe: Mutex::new(1),
                 citp: CitpPeer::new(),
             });
+            // Does nothing on iOS or Android.
+            permissions::check_at_launch(&[permissions::Request::new(
+                permissions::Permission::LocalNetwork,
+                "Without it, no Art-Net, sACN or CITP arrives from the console and the rig stays dark.",
+            )]);
             Ok(())
         })
         .invoke_handler(tauri::generate_handler![

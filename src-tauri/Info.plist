@@ -24,6 +24,6 @@
       plutil -p <app>.app/Contents/Info.plist | grep NSLocalNetwork
   -->
   <key>NSLocalNetworkUsageDescription</key>
-  <string>simpleVIS receives Art-Net and sACN lighting data from a console on your local network, so it can show your rig live. Nothing is sent out and nothing leaves the device.</string>
+  <string>simpleVIS receives Art-Net and sACN lighting data from a console on your local network, so it can show your rig live. It never sends lighting levels.</string>
 </dict>
 </plist>

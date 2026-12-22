@@ -21,7 +21,7 @@ name = "simplevis_lib"
 crate-type = ["staticlib", "cdylib", "rlib"]
 
 [workspace]
-members = ["crates/diag"]
+members = ["crates/diag", "crates/permissions"]
 
 [build-dependencies]
 tauri-build = { version = "2", features = [] }
@@ -36,6 +36,7 @@ serde_json = "1"
 socket2 = { version = "0.5", features = ["all"] }
 if-addrs = "0.13"
 diag = { path = "crates/diag" }
+permissions = { path = "crates/permissions" }
 
 # No USB serial exists on iOS or Android, and the crate has no backend for
 # either, so it is not merely unused there -- it will not link. See serial.rs,

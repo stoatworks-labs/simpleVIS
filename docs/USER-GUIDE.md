@@ -139,6 +139,7 @@ GPU to spare, not as the setting to leave it on.
 | Symptom | Cause |
 |---|---|
 | **No live input options in the browser** | Correct — a browser cannot receive UDP. Use the desktop build. |
+| **The rig stays dark on a Mac** | The desktop build asks for local network access when it first opens. If you said no, turn simpleVIS on in System Settings → Privacy & Security → Local Network. |
 | **USB DMX interface not receiving** | An *Open* DMX USB has no receive path at all. Only the Enttec DMX USB Pro can be an input. |
 | **A universe won't take a third source** | By design — two sources merge, a third is refused and reported. |
 | **Levels stopped after a source disappeared** | The merge has a 4-second timeout before it drops a stale source. |
