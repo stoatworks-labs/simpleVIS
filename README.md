@@ -75,14 +75,14 @@ the app's own controls.
 
 ## Download
 
-**[v0.4.6](https://github.com/stoatworks-labs/simpleVIS/releases/tag/v0.4.6)** — prebuilt for macOS, Windows and Linux. Pick your platform:
+**[v0.4.7](https://github.com/stoatworks-labs/simpleVIS/releases/tag/v0.4.7)** — prebuilt for macOS, Windows and Linux. Pick your platform:
 
 <details>
 <summary><b>macOS</b> — Universal (Apple Silicon + Intel)</summary>
 
 | Build | Download | Size |
 | --- | --- | --- |
-| Universal (Apple Silicon + Intel) · .dmg disk image | [`simpleVIS_0.4.6_universal.dmg`](https://github.com/stoatworks-labs/simpleVIS/releases/download/v0.4.6/simpleVIS_0.4.6_universal.dmg) | 5.6 MB |
+| Universal (Apple Silicon + Intel) · .dmg disk image | [`simpleVIS_0.4.7_universal.dmg`](https://github.com/stoatworks-labs/simpleVIS/releases/download/v0.4.7/simpleVIS_0.4.7_universal.dmg) | 5.5 MB |
 
 </details>
 
@@ -91,7 +91,7 @@ the app's own controls.
 
 | Build | Download | Size |
 | --- | --- | --- |
-| x64 · .exe installer | [`simpleVIS_0.4.6_x64-setup.exe`](https://github.com/stoatworks-labs/simpleVIS/releases/download/v0.4.6/simpleVIS_0.4.6_x64-setup.exe) | 2.3 MB |
+| x64 · .exe installer | [`simpleVIS_0.4.7_x64-setup.exe`](https://github.com/stoatworks-labs/simpleVIS/releases/download/v0.4.7/simpleVIS_0.4.7_x64-setup.exe) | 2.3 MB |
 
 </details>
 
@@ -100,14 +100,14 @@ the app's own controls.
 
 | Build | Download | Size |
 | --- | --- | --- |
-| x64 · .deb package (Debian/Ubuntu) | [`simpleVIS_0.4.6_amd64.deb`](https://github.com/stoatworks-labs/simpleVIS/releases/download/v0.4.6/simpleVIS_0.4.6_amd64.deb) | 3.4 MB |
-| x64 · .rpm package (Fedora/RHEL) | [`simpleVIS-0.4.6-1.x86_64.rpm`](https://github.com/stoatworks-labs/simpleVIS/releases/download/v0.4.6/simpleVIS-0.4.6-1.x86_64.rpm) | 3.4 MB |
+| x64 · .deb package (Debian/Ubuntu) | [`simpleVIS_0.4.7_amd64.deb`](https://github.com/stoatworks-labs/simpleVIS/releases/download/v0.4.7/simpleVIS_0.4.7_amd64.deb) | 3.4 MB |
+| x64 · .rpm package (Fedora/RHEL) | [`simpleVIS-0.4.7-1.x86_64.rpm`](https://github.com/stoatworks-labs/simpleVIS/releases/download/v0.4.7/simpleVIS-0.4.7-1.x86_64.rpm) | 3.4 MB |
 
 </details>
 
 Also in this release:
 
-- [`simpleVIS_0.4.6_universal.app.tar.gz`](https://github.com/stoatworks-labs/simpleVIS/releases/download/v0.4.6/simpleVIS_0.4.6_universal.app.tar.gz) — macOS app bundle (updater archive; the .dmg is the install), 5.6 MB
+- [`simpleVIS_0.4.7_universal.app.tar.gz`](https://github.com/stoatworks-labs/simpleVIS/releases/download/v0.4.7/simpleVIS_0.4.7_universal.app.tar.gz) — macOS app bundle (updater archive; the .dmg is the install), 5.5 MB
 
 All builds, checksums and release notes: [github.com/stoatworks-labs/simpleVIS/releases](https://github.com/stoatworks-labs/simpleVIS/releases).
 
