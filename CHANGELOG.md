@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.4.7 — 2026-12-31
+
+A dependency release; nothing in the app changed.
+
+### Changed
+- Rendered with **three.js 0.188.0**, and fast-xml-parser 5.12.2.
+
 ## v0.4.3 — 2026-10-06
 
 A dependency release; nothing in the app changed.
